@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title">Product List</div>
+      <div class="icon-cart" onclick="toggleCart()">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M17.31 14H9.72L5.95 2.68A1 1 0 0 0 5 2H2v2h2.28l3.54 10.63A2 2 0 0 0 9.72 16h7.59a2 2 0 0 0 1.87-1.3l2.76-7.35-1.87-.7zM10 18a2 2 0 1 0 0 4 2 2 0 1 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 1 0 0-4"></path>
+          <path d="m11.71 7.29-1.42 1.42 2.71 2.7 4.71-4.7-1.42-1.42L13 8.59z"></path>
+        </svg>
+        <span id="cart-count">0</span>
+      </div>
+    </header>
+
+    <!-- Product list container -->
+    <div id="product-container" class="listProduct"></div>
+
+    <!-- Cart sidebar -->
+    <aside id="cart">
+      <h2>Your Cart</h2>
+      <div id="listProduct"></div>
+      <p id="cart-total">Total: $0.00</p>
+      <button onclick="checkout()">Checkout</button>
+    </aside>
+  </div>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
+
